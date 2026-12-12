@@ -129,7 +129,7 @@
       "last_settled": "2026-12-10",
       "lost_days": [],
       "last_request": null,
-      "holds_terms": false
+      "holds_terms": true
     }
   ]
 }
