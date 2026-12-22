@@ -99,7 +99,7 @@
         "2026-11",
         "2026-12"
       ],
-      "last_settled": "2026-12-21",
+      "last_settled": "2026-12-22",
       "lost_days": [],
       "last_request": null,
       "holds_terms": false
@@ -126,7 +126,7 @@
         "2026-11",
         "2026-12"
       ],
-      "last_settled": "2026-12-20",
+      "last_settled": "2026-12-21",
       "lost_days": [],
       "last_request": null,
       "holds_terms": true
